@@ -11,36 +11,34 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. First, draw the horizontal and vertical reference lines using a pencil and scale. 
+2. Draw the front view by marking the required length and height according to the given dimensions.
+<img width="575" height="791" alt="Screenshot 2026-12-07 184108" src="https://github.com/user-attachments/assets/7c007ba7-1f7e-4e0e-ab50-0d456f41dac8" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+ 3. Draw a semicircular portion of radius R16 mm on the left side of the front view.
+ 4. Mark the centre of the semicircle and draw a circular hole of diameter 16 mm. 
+<img width="557" height="753" alt="Screenshot 2026-12-07 184139" src="https://github.com/user-attachments/assets/79399589-50c9-4349-a6b4-83e1a5b1bb05" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+5. Extend the rectangular portion towards the right side and mark the length of 36 mm. 
+6. Draw the projecting rectangular portion with a length of 32 mm from the main body. 
+<img width="1303" height="622" alt="Screenshot 2026-12-07 184209" src="https://github.com/user-attachments/assets/76554cc3-5ea5-489a-91f4-9a0c6f6c19de" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+7. Next, project the required lines upwards from the front view to draw the top view. 
+ 8. Draw the outer rectangular shape and provide a slot at the centre with a width of 18 mm, leaving 11 mm on both sides. 
+9. Mark the overall dimension of 52 mm and the required 11 mm distance as shown in the drawing
+ <img width="1367" height="592" alt="Screenshot 2026-12-07 184238" src="https://github.com/user-attachments/assets/ef12537b-eb1f-4e83-9d35-be51b48c4bc4" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+10. Project the front view towards the right side to draw the right-side view.
+ 11. Draw the rectangular shape with dimensions 40 mm × 32 mm and mark the circular hole of diameter 18 mm at the.
+ 12. Draw all the visible lines, hidden lines and centre lines using the appropriate line types. 
+13. Finally, darken the outlines, erase the unwanted construction lines and mark all the given dimensions neatly. 
+<img width="662" height="665" alt="Screenshot 2026-12-07 184308" src="https://github.com/user-attachments/assets/11b98f22-7e9e-4529-ab63-a1aec70ce3dd" />
 
 ## OUTPUT:
+<img width="1073" height="761" alt="Screenshot 2026-12-07 184409" src="https://github.com/user-attachments/assets/fc4f6abb-27d7-4507-b506-a8c0efccc0ff" />
+
+<img width="1083" height="801" alt="Screenshot_3 1_edited" src="https://github.com/user-attachments/assets/3cd4243e-eb5d-4fff-8244-01718e0a4c3f" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
